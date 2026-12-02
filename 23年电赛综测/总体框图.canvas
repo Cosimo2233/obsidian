@@ -1,0 +1,25 @@
+{
+	"nodes":[
+		{"id":"ade153871216feb2","type":"text","text":"## 文氏电桥生成正弦波\n","x":-125,"y":-30,"width":258,"height":50},
+		{"id":"326f86e9f0b8a068","type":"text","text":"## 施密特触发器","x":-92,"y":80,"width":192,"height":60},
+		{"id":"b45af165b9796b8e","type":"text","text":"## 低通滤波电路","x":-121,"y":-160,"width":250,"height":60},
+		{"id":"3fbe69192348b9da","type":"text","text":"## 反相积分电路","x":-96,"y":220,"width":201,"height":60},
+		{"id":"26a725f074064101","x":280,"y":-37,"width":200,"height":57,"type":"text","text":"# 反相比例电路"},
+		{"id":"426867aeadd22bcc","x":620,"y":-37,"width":160,"height":54,"type":"text","text":"## 积分电路"},
+		{"id":"b67f8877bbccb114","x":900,"y":-37,"width":140,"height":60,"type":"text","text":"## 积分电路"},
+		{"id":"f399ab4896e5c2d0","x":1160,"y":-41,"width":140,"height":58,"type":"text","text":"## 移相电路"},
+		{"id":"021af1355c540718","x":-34,"y":360,"width":77,"height":60,"type":"text","text":"## 0V"}
+	],
+	"edges":[
+		{"id":"5ea71612e711fb74","fromNode":"ade153871216feb2","fromSide":"top","toNode":"b45af165b9796b8e","toSide":"bottom"},
+		{"id":"f35951d3360a270d","fromNode":"ade153871216feb2","fromSide":"bottom","toNode":"326f86e9f0b8a068","toSide":"top"},
+		{"id":"6931557c65fec6db","fromNode":"326f86e9f0b8a068","fromSide":"bottom","toNode":"3fbe69192348b9da","toSide":"top"},
+		{"id":"9acf50a30d601c62","fromNode":"26a725f074064101","fromSide":"right","toNode":"426867aeadd22bcc","toSide":"left"},
+		{"id":"1610d69ed4fb169c","fromNode":"426867aeadd22bcc","fromSide":"right","toNode":"b67f8877bbccb114","toSide":"left"},
+		{"id":"d40675bc8f9f99b6","fromNode":"b67f8877bbccb114","fromSide":"right","toNode":"f399ab4896e5c2d0","toSide":"left"},
+		{"id":"12f91454c7c843a0","fromNode":"f399ab4896e5c2d0","fromSide":"top","toNode":"26a725f074064101","toSide":"top"},
+		{"id":"0aae51f003250fed","fromNode":"b45af165b9796b8e","fromSide":"right","toNode":"26a725f074064101","toSide":"left","label":"正弦波"},
+		{"id":"c0de6b3f91c5c206","fromNode":"3fbe69192348b9da","fromSide":"right","toNode":"26a725f074064101","toSide":"left","label":"三角波"},
+		{"id":"d9980f5ffd7e6ac8","fromNode":"021af1355c540718","fromSide":"right","toNode":"26a725f074064101","toSide":"bottom"}
+	]
+}

@@ -1,0 +1,249 @@
+{
+  "main": {
+    "id": "c068a0bc3b35eaf1",
+    "type": "split",
+    "children": [
+      {
+        "id": "d992571bbde0ab22",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9a99ed18cfd44872",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "复变函数/00_总复习索引.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "00_总复习索引"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a8d48d6086ab0e4c",
+    "type": "split",
+    "children": [
+      {
+        "id": "6642d6517524156d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8a54b2fb87b8d52b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "591e69930d3c4d63",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "281abee5d0a89d16",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 314.8333435058594
+  },
+  "right": {
+    "id": "c015b7e8058595db",
+    "type": "split",
+    "children": [
+      {
+        "id": "41976084749b29c3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "228bbbf4d50864ce",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "c7bab7b207e85b4f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "6addf4c1f8bebefa",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "79a799db73477b1c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "ed0010009e4067d4",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          },
+          {
+            "id": "7d6ce57efaeb3895",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 533.1666259765625
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "random-note:开始漫游笔记": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "7d6ce57efaeb3895",
+  "lastOpenFiles": [
+    "复变函数/2023-2024学年复变函数与积分变换考点整理.md",
+    "复变函数/02_解析函数.md",
+    "复变函数/01_复数与复变函数.md",
+    "复变函数/00_总复习索引.md",
+    "23年电赛综测/23年电赛综测.md",
+    "测控导论/mmexport1795233831370_1795233847420edit.jpg",
+    "测控导论/CH585蓝牙触摸键盘设计注意事项.md",
+    "复变函数/2024-2025学年复变函数与积分变换考点整理.md",
+    "复变函数/09_拉普拉斯变换.md",
+    "复变函数/08_傅里叶变换.md",
+    "复变函数/05_留数及其应用.md",
+    "复变函数/04_解析函数的级数表示.md",
+    "复变函数/03_复变函数的积分.md",
+    "复变函数",
+    "电子厂/沁恒CH585M电容容触摸式PCB键盘.md",
+    "电子厂/A7A实时翻译工具.md",
+    "模电/MOS管的工作状态.md",
+    "测控导论/测控级数与仪器专业导论课程论文.md",
+    "测控导论/测控导论课程论文_Codex写作说明.md",
+    "测控导论/IMG_20261121_112010.jpg",
+    "测控导论/IMG_20261121_112000.jpg",
+    "23年电赛综测/附件/csdn-136042013-003.png",
+    "23年电赛综测/附件/csdn-136042013-002.png",
+    "23年电赛综测/附件/csdn-136042013-001.png",
+    "电子厂/A7A.md",
+    "23年电赛综测/总体框图.canvas",
+    "23年电赛综测/~$23年电赛综测.pptx",
+    "23年电赛综测/23年电赛综测.pptx",
+    "23年电赛综测/附件/csdn-136042013-076.png",
+    "23年电赛综测/附件/csdn-136042013-075.png",
+    "23年电赛综测/附件/csdn-136042013-074.png",
+    "23年电赛综测/附件/csdn-136042013-073.png",
+    "23年电赛综测/附件",
+    "未命名.md",
+    "嵌入式/未命名.md",
+    "模电",
+    "嵌入式/~$A实时翻译工具.docx",
+    "嵌入式/A7A实时翻译工具.docx",
+    "日记/2026-10-10.md",
+    "嵌入式/[沁恒.md",
+    "嵌入式/LLM的边缘部署.md",
+    "日记/2026-10-07.md",
+    "2026-10-07.md",
+    "日记",
+    "新建文件夹",
+    "电子厂"
+  ]
+}
